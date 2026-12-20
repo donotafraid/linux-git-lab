@@ -1,0 +1,9 @@
+build/
+out/
+*.o
+*.log
+!linux/text/access.log
+.env
+*.pem
+id_rsa*
+.DS_Store
