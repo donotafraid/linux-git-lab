@@ -7,3 +7,8 @@ out/
 *.pem
 id_rsa*
 .DS_Store
+
+id_rsa*
+id_ed25519*
+*.pem
+*.key
